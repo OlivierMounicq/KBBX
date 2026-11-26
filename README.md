@@ -71,7 +71,8 @@ select avgPrice:avg price by sym from trades
 
 select totalQty:sum qty, avgPrice:avg price, minPrice:min price, maxPrice:max price by sym from trades
 
-
+/Calcule le VWAP de chaque instrument. Le VWAP est la moyenne des prix pondérée par les quantités.
+select vwap:(sum price*qty)%sum qty by sym from trades
 
 
 ```
